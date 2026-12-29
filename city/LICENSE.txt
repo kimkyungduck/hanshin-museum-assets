@@ -1,3 +1,4 @@
 City aerial photos: Sentinel-2 cloudless - https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2020), CC BY-NC-SA 4.0, resized.
 Buildings (*-bld.bin): (c) OpenStreetMap contributors, ODbL 1.0, simplified to boxes; missing heights estimated.
+Roads (*-way.bin) and district names (*-gu.json): (c) OpenStreetMap contributors, ODbL 1.0, simplified.
 Elevation (*-dem.png): Mapzen Terrain Tiles (SRTM, GMTED2010 courtesy of USGS; ETOPO1, NOAA).
