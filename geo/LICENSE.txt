@@ -1,0 +1,4 @@
+Buildings, roads, land and water (geo/*): Overture Maps Foundation release 2026-12-16.0, overturemaps.org.
+(c) OpenStreetMap contributors, Overture Maps Foundation. Available under the Open Database License (ODbL).
+Building footprints also from Qian Shi et al. (2023), doi:10.5281/zenodo.8174931, CC BY 4.0. Land cover: ESA WorldCover, CC BY 4.0.
+Simplified and cut into 2 km tiles; missing building heights are estimated.
