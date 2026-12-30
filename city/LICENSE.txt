@@ -1,5 +1,6 @@
 City aerial photos: Sentinel-2 cloudless - https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2020), CC BY-NC-SA 4.0, resized.
 Buildings (*-bld.bin): (c) OpenStreetMap contributors, ODbL 1.0, simplified to boxes; missing heights estimated.
 Roads (*-way.bin): (c) OpenStreetMap contributors, ODbL 1.0, simplified.
+Road network (kr-net.gz) and station names in places.json: Overture Maps Foundation release 2026-12-16.0, (c) OpenStreetMap contributors, ODbL 1.0, simplified.
 Place names (places.json): KOSTAT administrative divisions 2018 via southkorea/southkorea-maps, free to share or remix.
 Elevation (*-dem.png): Mapzen Terrain Tiles (SRTM, GMTED2010 courtesy of USGS; ETOPO1, NOAA).
